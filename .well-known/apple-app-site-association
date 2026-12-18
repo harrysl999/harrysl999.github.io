@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["PS6T5397BJ.io.github.harrysl999.glasseslab"],
+        "components": [{ "/": "/glasseslab*" }]
+      }
+    ]
+  }
+}
